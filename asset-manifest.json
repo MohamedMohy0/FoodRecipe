@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/FoodRecipe/static/css/main.51579af2.css",
-    "main.js": "/FoodRecipe/static/js/main.974c8325.js",
+    "main.js": "/FoodRecipe/static/js/main.2af01ad8.js",
     "static/js/453.c2ea0d57.chunk.js": "/FoodRecipe/static/js/453.c2ea0d57.chunk.js",
     "index.html": "/FoodRecipe/index.html",
     "main.51579af2.css.map": "/FoodRecipe/static/css/main.51579af2.css.map",
-    "main.974c8325.js.map": "/FoodRecipe/static/js/main.974c8325.js.map",
+    "main.2af01ad8.js.map": "/FoodRecipe/static/js/main.2af01ad8.js.map",
     "453.c2ea0d57.chunk.js.map": "/FoodRecipe/static/js/453.c2ea0d57.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.51579af2.css",
-    "static/js/main.974c8325.js"
+    "static/js/main.2af01ad8.js"
   ]
 }
